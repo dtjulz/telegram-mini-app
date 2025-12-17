@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>English with Juliya</title>
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f6f8;
+      padding: 20px;
+      margin: 0;
+    }
+    h2 {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+    .btn {
+      display: block;
+      background: #1e90ff;
+      color: #fff;
+      padding: 15px;
+      margin-bottom: 12px;
+      border-radius: 12px;
+      text-align: center;
+      text-decoration: none;
+      font-size: 17px;
+      transition: 0.2s;
+    }
+    .btn:hover {
+      opacity: 0.9;
+    }
+  </style>
+</head>
+
+<body>
+
+<h2>🇬🇧 Разговорный английский</h2>
+
+<a class="btn" href="https://t.me/ТВОЙ_КАНАЛ/1">👋 О себе</a>
+<a class="btn" href="https://t.me/ТВОЙ_КАНАЛ/10">⭐ Лучшее за месяц</a>
+<a class="btn" href="https://t.me/ТВОЙ_КАНАЛ/20">📘 Грамматика</a>
+<a class="btn" href="https://t.me/ТВОЙ_КАНАЛ/30">🗣 Практика</a>
+<a class="btn" href="https://t.me/ТВОЙ_КАНАЛ/40">📖 Лексика</a>
+<a class="btn" href="https://t.me/ТВОЙ_КАНАЛ/50">🖼 Картинки</a>
+<a class="btn" href="https://t.me/ТВОЙ_КАНАЛ/60">💬 Отзывы</a>
+<a class="btn" href="https://t.me/ТВОЙ_КАНАЛ/70">🎁 Бесплатные материалы</a>
+<a class="btn" href="https://t.me/ТВОЙ_КАНАЛ/80">🎯 Для начинающих</a>
+<a class="btn" href="https://t.me/ТВОЙ_КАНАЛ/90">🚀 Для продвинутых</a>
+
+<script>
+  Telegram.WebApp.ready();
+</script>
+
+</body>
+</html>
